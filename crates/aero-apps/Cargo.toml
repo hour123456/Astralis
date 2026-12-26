@@ -12,3 +12,5 @@ astralis-font.workspace = true
 aero-wm.workspace = true
 astralis-fs.workspace = true
 astralis-updater.workspace = true
+kernel-sched = { path = "../kernel-sched" }
+

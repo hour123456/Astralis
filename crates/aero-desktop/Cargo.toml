@@ -10,4 +10,3 @@ description = "Windows Vista/7 Aero Desktop shell: Login, Glossy Taskbar, Start 
 astralis-abi.workspace = true
 astralis-font.workspace = true
 aero-wm.workspace = true
-aero-apps.workspace = true
