@@ -7,6 +7,23 @@ edition = "2021"
 authors = ["Astralis Developer <dev@astralis.os>"]
 license = "MIT OR Apache-2.0"
 description = "Pure Rust + inline 16-bit Real Mode Legacy BIOS bootloader (El Torito & MBR/GPT) for Astralis OS"
+default-run = "bios_stage"
+
+[lib]
+name = "boot_bios"
+path = "src/lib.rs"
+
+[[bin]]
+name = "bios_stage"
+path = "src/main.rs"
+test = false
+doctest = false
+
+[[bin]]
+name = "mbr"
+path = "src/bin/mbr.rs"
+test = false
+doctest = false
 
 [dependencies]
 astralis-abi = { path = "../astralis-abi" }
@@ -16,6 +33,6 @@ panic = "abort"
 
 [profile.release]
 panic = "abort"
-opt-level = 3
+opt-level = "s"
 lto = true
 codegen-units = 1
