@@ -42,7 +42,6 @@ drivers-storage = { path = "crates/drivers-storage" }
 astralis-fs = { path = "crates/astralis-fs" }
 astralis-updater = { path = "crates/astralis-updater" }
 aero-wm = { path = "crates/aero-wm" }
-aero-apps = { path = "crates/aero-apps" }
 
 [profile.release]
 opt-level = 3

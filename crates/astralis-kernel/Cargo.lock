@@ -11,13 +11,13 @@ dependencies = [
  "astralis-font",
  "astralis-fs",
  "astralis-updater",
+ "kernel-sched",
 ]
 
 [[package]]
 name = "aero-desktop"
 version = "1.0.0"
 dependencies = [
- "aero-apps",
  "aero-wm",
  "astralis-abi",
  "astralis-font",
