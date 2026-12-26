@@ -8,3 +8,5 @@ description = "Host build tool to assemble dual UEFI + Legacy BIOS El Torito hyb
 
 [dependencies]
 astralis-abi.workspace = true
+astralis-fs.workspace = true
+astralis-updater.workspace = true
