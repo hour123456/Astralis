@@ -1,0 +1,13 @@
+[package]
+name = "drivers-audio"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Intel HD Audio (04:03) controller/codec driver and system audio alerts"
+
+[dependencies]
+astralis-abi.workspace = true
+kernel-arch.workspace = true
+kernel-mm.workspace = true
+drivers-platform.workspace = true

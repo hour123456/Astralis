@@ -1,0 +1,12 @@
+[package]
+name = "kernel-sched"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Preemptive SMP scheduler, process/thread management, IPC channels, timers, and dmesg ring buffer"
+
+[dependencies]
+astralis-abi.workspace = true
+kernel-arch.workspace = true
+kernel-mm.workspace = true

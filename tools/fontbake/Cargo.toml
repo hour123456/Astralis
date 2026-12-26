@@ -1,0 +1,10 @@
+[package]
+name = "fontbake"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Host build tool to bake NanumGothic Korean/English glyphs into compact anti-aliased .afnt font atlases"
+
+[dependencies]
+astralis-font.workspace = true

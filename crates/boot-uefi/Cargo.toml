@@ -1,0 +1,21 @@
+[workspace]
+
+[package]
+name = "boot-uefi"
+version = "1.0.0"
+edition = "2021"
+authors = ["Astralis Developer <dev@astralis.os>"]
+license = "MIT OR Apache-2.0"
+description = "Pure Rust UEFI bootloader (BOOTX64.EFI) for Astralis OS"
+
+[dependencies]
+astralis-abi = { path = "../astralis-abi" }
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+opt-level = 3
+lto = true
+codegen-units = 1

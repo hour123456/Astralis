@@ -1,0 +1,17 @@
+# Build artifacts
+/target
+crates/*/target
+tools/*/target
+/dist
+
+# Disk, ISO, and capture images
+*.qcow2
+*.iso
+*.img
+*.ppm
+*.png
+
+# Editor / OS clutter
+.DS_Store
+*.swp
+*~

@@ -1,0 +1,50 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/astralis-abi",
+    "crates/astralis-font",
+    "crates/kernel-arch",
+    "crates/kernel-mm",
+    "crates/kernel-sched",
+    "crates/drivers-platform",
+    "crates/drivers-gpu",
+    "crates/drivers-storage",
+    "crates/drivers-net",
+    "crates/drivers-audio",
+    "crates/astralis-fs",
+    "crates/astralis-updater",
+    "crates/aero-wm",
+    "crates/aero-installer",
+    "crates/aero-desktop",
+    "crates/aero-apps",
+    "tools/fontbake",
+    "tools/mkiso",
+]
+exclude = [
+    "crates/boot-uefi",
+    "crates/boot-bios",
+    "crates/astralis-kernel",
+]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+authors = ["Astralis Developer <dev@astralis.os>"]
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+astralis-abi = { path = "crates/astralis-abi" }
+astralis-font = { path = "crates/astralis-font" }
+kernel-arch = { path = "crates/kernel-arch" }
+kernel-mm = { path = "crates/kernel-mm" }
+drivers-platform = { path = "crates/drivers-platform" }
+drivers-storage = { path = "crates/drivers-storage" }
+astralis-fs = { path = "crates/astralis-fs" }
+astralis-updater = { path = "crates/astralis-updater" }
+aero-wm = { path = "crates/aero-wm" }
+aero-apps = { path = "crates/aero-apps" }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

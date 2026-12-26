@@ -1,0 +1,13 @@
+[package]
+name = "drivers-net"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Intel e1000/e1000e, Realtek RTL8168, VMware VMXNET3 NIC drivers and pure Rust TCP/IP/DHCP/DNS/HTTP stack"
+
+[dependencies]
+astralis-abi.workspace = true
+kernel-arch.workspace = true
+kernel-mm.workspace = true
+drivers-platform.workspace = true

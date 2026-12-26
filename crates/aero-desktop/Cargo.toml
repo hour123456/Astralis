@@ -1,0 +1,13 @@
+[package]
+name = "aero-desktop"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Windows Vista/7 Aero Desktop shell: Login, Glossy Taskbar, Start Orb, 2-Column Start Menu, Aero Peek, System Tray"
+
+[dependencies]
+astralis-abi.workspace = true
+astralis-font.workspace = true
+aero-wm.workspace = true
+aero-apps.workspace = true

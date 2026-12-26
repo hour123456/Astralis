@@ -1,0 +1,14 @@
+[package]
+name = "aero-apps"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Built-in Astralis Aero applications: Explorer, Shell Terminal, Task Manager, Device Manager, Control Panel, Notepad, Calculator"
+
+[dependencies]
+astralis-abi.workspace = true
+astralis-font.workspace = true
+aero-wm.workspace = true
+astralis-fs.workspace = true
+astralis-updater.workspace = true

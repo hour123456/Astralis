@@ -1,0 +1,10 @@
+[package]
+name = "mkiso"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Host build tool to assemble dual UEFI + Legacy BIOS El Torito hybrid astralis-1.0-x86_64.iso"
+
+[dependencies]
+astralis-abi.workspace = true

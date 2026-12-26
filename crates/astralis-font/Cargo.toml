@@ -1,0 +1,10 @@
+[package]
+name = "astralis-font"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Anti-aliased Korean/English bitmap font atlas reader (.afnt) for Astralis OS"
+
+[dependencies]
+astralis-abi.workspace = true

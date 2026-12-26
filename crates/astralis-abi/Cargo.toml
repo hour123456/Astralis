@@ -1,0 +1,9 @@
+[package]
+name = "astralis-abi"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Core no_std ABI contracts, BootInfo, ELF64 parser, HAL traits, and synchronization primitives for Astralis OS"
+
+[dependencies]

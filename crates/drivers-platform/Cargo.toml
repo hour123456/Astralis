@@ -1,0 +1,12 @@
+[package]
+name = "drivers-platform"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "ACPI tables, PCIe ECAM, motherboard chipset DB, CMOS RTC, PS/2, VMware vmmouse, and USB xHCI/EHCI HID"
+
+[dependencies]
+astralis-abi.workspace = true
+kernel-arch.workspace = true
+kernel-mm.workspace = true

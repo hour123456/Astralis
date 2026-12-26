@@ -1,0 +1,13 @@
+[package]
+name = "drivers-gpu"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Unified DisplayAdapter drivers: GOP/VBE + PAT WC, VMware SVGA II, Bochs BGA, NVIDIA/AMD/Intel PCIe modules"
+
+[dependencies]
+astralis-abi.workspace = true
+kernel-arch.workspace = true
+kernel-mm.workspace = true
+drivers-platform.workspace = true

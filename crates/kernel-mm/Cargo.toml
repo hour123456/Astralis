@@ -1,0 +1,11 @@
+[package]
+name = "kernel-mm"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Physical Buddy Frame Allocator, 4-level paging with PAT WC, slab heap, and SMBIOS DDR3/4/5 parser"
+
+[dependencies]
+astralis-abi.workspace = true
+kernel-arch.workspace = true

@@ -1,0 +1,10 @@
+[package]
+name = "astralis-fs"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "VFS, journaled AstralisFS, FAT32 R/W + formatter, ISO-9660 + Rock Ridge, and virtual filesystems"
+
+[dependencies]
+astralis-abi.workspace = true

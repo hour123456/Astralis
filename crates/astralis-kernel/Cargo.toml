@@ -1,0 +1,36 @@
+[workspace]
+
+[package]
+name = "astralis-kernel"
+version = "1.0.0"
+edition = "2021"
+authors = ["Astralis Developer <dev@astralis.os>"]
+license = "MIT OR Apache-2.0"
+description = "Astralis OS 64-bit bare-metal kernel ELF binary"
+
+[dependencies]
+astralis-abi = { path = "../astralis-abi" }
+astralis-font = { path = "../astralis-font" }
+kernel-arch = { path = "../kernel-arch" }
+kernel-mm = { path = "../kernel-mm" }
+kernel-sched = { path = "../kernel-sched" }
+drivers-platform = { path = "../drivers-platform" }
+drivers-gpu = { path = "../drivers-gpu" }
+drivers-storage = { path = "../drivers-storage" }
+drivers-net = { path = "../drivers-net" }
+drivers-audio = { path = "../drivers-audio" }
+astralis-fs = { path = "../astralis-fs" }
+astralis-updater = { path = "../astralis-updater" }
+aero-wm = { path = "../aero-wm" }
+aero-installer = { path = "../aero-installer" }
+aero-desktop = { path = "../aero-desktop" }
+aero-apps = { path = "../aero-apps" }
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+opt-level = 3
+lto = true
+codegen-units = 1

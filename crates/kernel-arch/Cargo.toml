@@ -1,0 +1,10 @@
+[package]
+name = "kernel-arch"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "x86-64 CPUID, SIMD/AVX, PAT, GDT/IDT, LAPIC/x2APIC, IOAPIC, HPET/TSC, SMP, and SYSCALL support"
+
+[dependencies]
+astralis-abi.workspace = true

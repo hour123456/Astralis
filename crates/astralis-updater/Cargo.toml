@@ -1,0 +1,10 @@
+[package]
+name = "astralis-updater"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Pure Rust Ed25519 + SHA-256 signature verifier and A/B atomic rollback update engine"
+
+[dependencies]
+astralis-abi.workspace = true

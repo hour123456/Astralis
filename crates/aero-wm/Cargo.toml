@@ -1,0 +1,11 @@
+[package]
+name = "aero-wm"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Windows Vista/7 AeroDWM glass compositor, SIMD frosted blur, Aero Snap, dirty-rect engine, and Korean 2-beolsik IME"
+
+[dependencies]
+astralis-abi.workspace = true
+astralis-font.workspace = true
